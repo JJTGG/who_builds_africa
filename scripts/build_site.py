@@ -205,7 +205,7 @@ def stats_cards(data):
         (len(data["sources"]), "sources linked"),
     ]
     return "\n".join(
-        f'<div class="stat"><b data-count="{n}">0</b><span>{label}</span></div>' for n, label in stats
+        f'<div class="stat"><b data-count="{n}">{n}</b><span>{label}</span></div>' for n, label in stats
     )
 
 
